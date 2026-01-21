@@ -12,7 +12,6 @@ A modern, frontend-only micro-blogging platform built with React and Redux Toolk
 - **Like System**: Like posts with optimistic updates
 
 ### User Experience
-- **Beautiful Modern Design**: Glassmorphism effects with gradient backgrounds
 - **Responsive Layout**: Works perfectly on desktop and mobile
 - **Smooth Animations**: Hover effects and transitions
 - **Loading States**: Clear feedback during operations
@@ -21,7 +20,6 @@ A modern, frontend-only micro-blogging platform built with React and Redux Toolk
 ### Technical Features
 - **Redux Toolkit**: Modern state management with RTK
 - **Mock API**: Realistic network simulation with delays
-- **Property-Based Testing**: Comprehensive test coverage
 - **Error Boundaries**: Graceful failure handling
 - **Session Persistence**: Data persists during app session
 
@@ -49,9 +47,7 @@ The application will open at `http://localhost:3000`
 ### Available Scripts
 ```bash
 npm start          # Start development server
-npm test           # Run test suite
 npm run build      # Build for production
-npm run eject      # Eject from Create React App
 ```
 
 ## 🏗️ Architecture
@@ -68,15 +64,13 @@ src/
 │   ├── CreatePost.js       # Post creation form
 │   ├── PostsList.js        # Posts list container
 │   ├── PostCard.js         # Individual post display
-│   ├── PostModal.js        # Post editing modal
-│   └── *.test.js           # Component tests
+│   |__ PostModal.js        # Post editing modal
 ├── api/                    # Mock API layer
 │   ├── postsApi.js         # API simulation
 │   └── postsApi.test.js    # API tests
 ├── utils/                  # Utility functions
 │   ├── validation.js       # Input validation
-│   ├── retryMechanism.js   # Error retry logic
-│   └── *.test.js           # Utility tests
+│   |__ retryMechanism.js   # Error retry logic
 └── store/                  # Redux store configuration
     └── index.js            # Store setup
 ```
@@ -229,8 +223,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **React Team**: For the amazing React framework
 - **Redux Toolkit Team**: For simplifying Redux
 - **Create React App**: For the development setup
-- **Testing Library**: For excellent testing utilities
 
 ---
-
-**Built with ❤️ using React, Redux Toolkit, and modern web technologies**
